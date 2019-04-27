@@ -1,6 +1,6 @@
 ## login
 
-หน้าแรกจะเป็นหน้าlogin ให้ผู้ใช้กรอกusernameและpasswordที่มีเพื่อลงชื่อเข้าใช้
+หน้าแรกจะเป็นหน้าlogin ให้ผู้ใช้กรอกusernameและpasswordที่มีเพื่อลงชื่อเข้าใช้งาน
 
 
 <a href='https://postimg.cc/bGfm6wTw' target='_blank'><img src='https://i.postimg.cc/YShTC4LY/1556251789089.jpg' border='0' alt='1556251789089'/></a>
