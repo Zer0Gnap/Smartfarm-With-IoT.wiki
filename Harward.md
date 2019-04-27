@@ -6,7 +6,7 @@
 * int scl = หมายเชข GPIO ที่ต้องการจะใช้เป็นขา SCL (ค่าเริ่มต้น = -1)
 * long frequency = ความเร็วในการส่งข้อมูล (ค่าเริ่มต้น = 100kHz)
 
-หากไม่มีการกำหนดค่าในพารามิเตอร์ sda และ scl โปรแกรมจะใช้ขขาตาม Pinout ซึ่ง ESP32 จะใช้ขา GPIO22 เป็นขา SCL และขา GPIO21 เป็นขา SDA
+หากไม่มีการกำหนดค่าในพารามิเตอร์ sda และ scl โปรแกรมจะใช้ขาตาม Pinout ซึ่ง ESP32 จะใช้ขา GPIO22 เป็นขา SCL และขา GPIO21 เป็นขา SDA
 
 [![i2c.png](https://i.postimg.cc/153v1J7X/i2c.png)](https://postimg.cc/7bj3gMkr)
 
