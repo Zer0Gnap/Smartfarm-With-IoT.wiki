@@ -1,5 +1,7 @@
 ## login
 <a href='https://postimg.cc/bGfm6wTw' target='_blank'><img src='https://i.postimg.cc/YShTC4LY/1556251789089.jpg' border='0' alt='1556251789089'/></a>
+หน้าแรกจะเป็นหน้าlogin ให้ผู้ใช้กรอกusernameและpasswordที่เพื่อลงชื่อเข้าใช้
 
 ## dasbord
 <a href='https://postimg.cc/8scmmvSb' target='_blank'><img src='https://i.postimg.cc/CMHrYCr9/1556251849374.jpg' border='0' alt='1556251849374'/></a>
+เมื่อloginเข้าสู่ระบบจะเข้ามายังหน้าdasbord ซึ่งเป็นหน้าหลักที่มีไว้แสดงค่าต่างๆ ได้แก่ อุณหภูมิอากาศ-น้ำ-ปุ๋ย ความชื้นในดิน ความดัน และ ค่าแสงสว่าง
