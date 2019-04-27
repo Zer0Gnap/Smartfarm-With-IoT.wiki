@@ -1,7 +1,7 @@
 # Hardware
 ### 1.Library Wire.h
 ในการใช้งานการเชื่อมต่อแบบ I2C จะใช้งานผ่านไลบารี่ Wire.h เสมอ โดยเริ่มต้นจะต้องเรียกใช้ Wire.begin() เพื่อกำหนดขาของ SCL, SDA ซึ่งมีรูปแบบการใช้ดังนี้
-> `void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);`
+`void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);`
 * int sda = หมายเลข GPIO ที่ต้องการจะใช้เป็นขา SDA (ค่าเริ่มต้น = -1)
 * int scl = หมายเชข GPIO ที่ต้องการจะใช้เป็นขา SCL (ค่าเริ่มต้น = -1)
 * long frequency = ความเร็วในการส่งข้อมูล (ค่าเริ่มต้น = 100kHz)
@@ -32,9 +32,21 @@
 TridentTD_LineNotify เป็นไลบรารี่สำหรับส่งเตือนเข้า Line Notify โดยสามารถใช้ได้กับ ESP8266 และ ESP32
 สามารถส่งได้ทั้ง ข้อความ สติ๊กเกอร์ และ รูปภาพด้วย URL ได้
 ความสามารถในการส่ง หากส่งไม่สำเร็จจะพยายามส่งให้ใหม่อัตโนมัติ 3 ครั้ง
->`LINE.setToken(.....) //กำหนด Token`
->`LINE.notify(.....) //คำสั่งส่งข้อความ`
+
+`LINE.setToken(.....) //กำหนด Token`
+
+`LINE.notify(.....) //คำสั่งส่งข้อความ`
 ### 11.Library Ultrasonic.h
+เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับควบคุม Ultrasonic HC-SR04 โดยมีคำสั่งที่ใช้ดังนี้
+
+`Ultrasonic ultrasonic(12,13); //กำหนดตัวแปล และกำหนดค่าพารามิเตอร์ Trig และ Echo ตามลำดับ`
+
+`ultrasonic.read() //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM`
+
+`ultrasonic.read(CM) //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM`
+
+`ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่า หน่วยเป็น inches`
+
 ### 12.Library time.h
 ### 13.Library EEPROM.h
 ### 14.Library BH1750.h
