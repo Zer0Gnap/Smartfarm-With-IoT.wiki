@@ -29,6 +29,11 @@
 ### 8.Library Adafruit_SSD1306.h
 ### 9.Library Microgear.h
 ### 10.Library TridentTD_LineNotify.h
+TridentTD_LineNotify เป็นไลบรารี่สำหรับส่งเตือนเข้า Line Notify โดยสามารถใช้ได้กับ ESP8266 และ ESP32
+สามารถส่งได้ทั้ง ข้อความ สติ๊กเกอร์ และ รูปภาพด้วย URL ได้
+ความสามารถในการส่ง หากส่งไม่สำเร็จจะพยายามส่งให้ใหม่อัตโนมัติ 3 ครั้ง
+>`LINE.setToken(.....) //กำหนด Token`
+>`LINE.notify(.....) //คำสั่งส่งข้อความ`
 ### 11.Library Ultrasonic.h
 ### 12.Library time.h
 ### 13.Library EEPROM.h
