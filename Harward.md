@@ -21,3 +21,15 @@
 ### 3.Library OneWire.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับใช้ติดต่อสื่อสารกับอุปกรณ์จำพวก 1-Wire ไว้ ซึ่ง 1-Wire เป็นการสื่อสารแบบบัสเดี่ยว จุดเด่นคือใช้สายสัญญาณเพียงเส้นเดียวแต่สามารถสื่อสารแบบ 2ทิศทางได้
 [![1-wire.png](https://i.postimg.cc/HxPMZdMH/1-wire.png)](https://postimg.cc/YGYjjc8y)
+
+### 4.Library DallasTemperature.h
+### 5.Library Adafruit_Sensor.h
+### 6.Library Adafruit_BME280.h
+### 7.Library Adafruit_GFX.h
+### 8.Library Adafruit_SSD1306.h
+### 9.Library Microgear.h
+### 10.Library TridentTD_LineNotify.h
+### 11.Library Ultrasonic.h
+### 12.Library time.h
+### 13.Library EEPROM.h
+### 14.Library BH1750.h
