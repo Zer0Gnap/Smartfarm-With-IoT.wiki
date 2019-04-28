@@ -48,6 +48,8 @@ TridentTD_LineNotify เป็นไลบรารี่สำหรับส�
 
 `ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่า หน่วยเป็น inches`
 
+[![71bn1j4-Kz-VL-SX425.jpg](https://i.postimg.cc/tRv51dBH/71bn1j4-Kz-VL-SX425.jpg)](https://postimg.cc/yW99tRqf)
+
 ### 12.Library time.h
 ### 13.Library EEPROM.h
 ### 14.Library BH1750.h
@@ -66,4 +68,6 @@ TridentTD_LineNotify เป็นไลบรารี่สำหรับส�
 `#include <Wire.h> //อ้างอิงถึง Library`
 
 `Wire.begin() //กำหนดขา SDA SCL ถ้าไม่กำหนดค่าอะไรเลย SDA,SCL จะใช้ขาของ Pinout`
+
+[![BH17050.jpg](https://i.postimg.cc/ryDhNY0p/BH17050.jpg)](https://postimg.cc/NLw7gDxh)
 
