@@ -27,5 +27,5 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 `Microgear.create ( key, secret, [alias] )`  เป็นการสร้าง microgear
 * `key` - เป็น key สำหรับ gear ที่จะรัน ใช้ในการอ้างอิงตัวตนของ gear
 * `secret` - เป็น secret ของ key ซึ่งจะใช้ประกอบในกระบวนการยืนยันตัวตน
-* `alias`  - เป็นการตั้งชื่อเรียก จะใส่ที่นี่หรือ setAlias() ทีหลังก็ได้
+* `alias`  - เป็นการตั้งชื่อเรียก จะใส่ใน`alias` หรือ `setAlias()`ภายหลังก็ได้
 
