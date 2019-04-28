@@ -15,6 +15,8 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 
 [![i2c.png](https://i.postimg.cc/153v1J7X/i2c.png)](https://postimg.cc/7bj3gMkr)
 
+***
+
 ### 2.Library SPI.h
 เป็นไลบารี่ที่มีการอ้างอิงถึงรีจิสเตอร์และการเชื่อมต่อสายที่ไม่ได้ระบุขาโดยตรง ซึ่ง SPI เป็นบัสสื่อสารอีกตัวหนึ่ง มีความสามารถในการเชื่อมต่ออุปกรณ์หลาย ๆ ตัวเข้าด้วยกันโดยใช้สายเส้นเดียวกัน การทำงานจะใช้สายสัญญาณ 2 เส้นในการรับ-ส่งข้อมูล และมีขาควบคุมการรับ-ส่งข้อมูล การใช้งานจะแบ่งเป็นตัวแม่ (Master) ซึ่งเป็นไมโครคอนโทรลเลอร์ และตัวลูก (Slave) คืออุปกรณ์ที่นำมาต่อเพื่อสื่อสารด้วย
 การสื่อสารผ่านบัส SPI มีสายสัญญาณทั้งหมด 4 เส้น คือ
@@ -23,13 +25,26 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 * SCK = เป็นสายควบคุมจังหวะการรับ–ส่งข้อมูล
 * CS = เป็นสายใช้ควบคุมอุปกรณ์ที่ต้องการจะคุยด้วย
 
+***
+
 ### 3.Library OneWire.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับใช้ติดต่อสื่อสารกับอุปกรณ์จำพวก 1-Wire ไว้ ซึ่ง 1-Wire เป็นการสื่อสารแบบบัสเดี่ยว จุดเด่นคือใช้สายสัญญาณเพียงเส้นเดียวแต่สามารถสื่อสารแบบ 2ทิศทางได้
 [![1-wire.png](https://i.postimg.cc/HxPMZdMH/1-wire.png)](https://postimg.cc/YGYjjc8y)
 
+***
+
 ### 4.Library DallasTemperature.h
+
+***
+
 ### 5.Library Adafruit_Sensor.h
+
+***
+
 ### 6.Library Adafruit_BME280.h
+
+***
+
 ### 7.Library Adafruit_SSD1306.h และ Library Adafruit_GFX.h
 เป็นไลบารี่สำหรับจอ OLED ที่ใช้ไดฟ์เวอร์ SSD1306 จอแสดงผล OLED สามารถต่อสายสัญญาณได้ทั้งแบบ I2C และ SPI
 ไลบารี่นี้ ควรใช้คู่กับไลบารี่ Wire.h
@@ -90,6 +105,9 @@ display.print("Text"); //ไม่ขึ้นบรรทัดใหม่
 display.display();
 ```
 [![128x64-tiny-oled-led-display.jpg](https://i.postimg.cc/wTxr4fT7/128x64-tiny-oled-led-display.jpg)](https://postimg.cc/fkF5JvdN)
+
+***
+
 ### 8.Library Microgear.h
 ไลบารี่นี้ เป็นไลบารี่ของ NETPIE ที่เป็น Platfrom IOT โดยคำสั่งที่ใช้มีดังนี้
 เริ่มต้นให้สร้าง microgear
@@ -201,6 +219,8 @@ void onMsghandler(char *topic, uint8_t* msg, unsigned int msglen) {
 }
 ```
 
+***
+
 ### 9.Library TridentTD_LineNotify.h
 TridentTD_LineNotify เป็นไลบรารี่สำหรับส่งเตือนเข้า Line Notify โดยสามารถใช้ได้กับ ESP8266 และ ESP32
 สามารถส่งได้ทั้ง ข้อความ สติ๊กเกอร์ และ รูปภาพด้วย URL ได้
@@ -213,6 +233,9 @@ LINE.setToken(.....) //กำหนด Token
 
 LINE.notify(.....) //คำสั่งส่งข้อความ
 ```
+
+***
+
 ### 10.Library Ultrasonic.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับควบคุม Ultrasonic HC-SR04 โดยมีคำสั่งที่ใช้ดังนี้
 ```
@@ -228,6 +251,8 @@ ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่
 ```
 
 [![71bn1j4-Kz-VL-SX425.jpg](https://i.postimg.cc/tRv51dBH/71bn1j4-Kz-VL-SX425.jpg)](https://postimg.cc/yW99tRqf)
+
+***
 
 ### 11.Library time.h
 ไลบารี่นี้เป็นไลบารี่เวลา จะใช้ไลบารี่นี้เพื่อดึงเวลาจาก sever
@@ -276,6 +301,8 @@ String Date() {
 ```
 โดยวิธีเรียกใช้คือ `Date();`
 
+***
+
 ### 12.Library EEPROM.h
 ไลบารี่นี้มีอยู่แล้วใน Arduino IDE อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
 EEPROM เป็นหน่วยความจำขนาดเล็กที่จะเก็บไว้ถึงแม้จะปิดบอร์ดก็ตาม ไลบารี่นี้จะช่วยในการอ่านและเขียน EEPROM โดยคำสั่งที่ใช้มีดังนี้
@@ -291,6 +318,9 @@ EEPROM.write(... , ...) //เขียนค่า EEPROM โดยใส่พ�
 
 EEPROM.commit() //เป็นการบันทึกค่าลงใน EEPROM (ต้องใช้คำสั่งนี้ทุกครั้งที่มีกร EEPROM.write(... , ...))
 ```
+
+***
+
 ### 13.Library BH1750.h
 ไลบารี่นี้ เป็นไลบารี่ที่เก็บคำสั่งในการใช้งานของ BH1750 เอาไว้ โดยมีคำสั่งที่ใช้ดังนี้
 
