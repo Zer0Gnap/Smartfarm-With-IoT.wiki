@@ -48,4 +48,4 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 #### ```microgear.on (event, callback)``` 
 ###### การทำงาน microgear จะเป็น Event แล้วจึงไปเรียก function ที่กำหนดไว้
 * `event` = ชื่อ Event
-* `callback` = callback function
+* `callback` = เรียก function
