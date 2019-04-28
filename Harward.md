@@ -172,6 +172,52 @@ ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่
 [![71bn1j4-Kz-VL-SX425.jpg](https://i.postimg.cc/tRv51dBH/71bn1j4-Kz-VL-SX425.jpg)](https://postimg.cc/yW99tRqf)
 
 ### 12.Library time.h
+ไลบารี่นี้เป็นไลบารี่เวลา จะใช้ไลบารี่นี้เพื่อดึงเวลาจาก sever
+```
+#include <time.h> //อ้างอิง Library
+```
+กำหนด Timezone และ server ของเวลา
+```
+configTime(timezone, dst, ntp_server1, ntp_server2, ntp_server3);
+```
+* timezone = โซนเวลาของประเทศที่ต้องการ
+* dst = Daylight Savings Time
+* ntp_server1, ntp_server2, ntp_server3 = server เวลา
+
+โดยเมื่อต้องการเวลา สามารถเขียนโค้ดได้ดังนี้
+```
+String Time() {
+  time_t now = time(nullptr);
+  struct tm* newtime = localtime(&now);
+
+  String tmpNow = "";
+  tmpNow += " ";
+  tmpNow += String(newtime->tm_hour);
+  tmpNow += ":";
+  tmpNow += String(newtime->tm_min);
+  tmpNow += ":";
+  tmpNow += String(newtime->tm_sec);
+  return tmpNow;
+}
+```
+โดยวิธีการเรียกใช้คือ `Time();`
+และเมื่อต้องการวัน เดือน ปี ปัจจุบัน สามารถเขียนโค้ดได้ดังนี้
+```
+String Date() {
+  time_t now = time(nullptr);
+  struct tm* newtime = localtime(&now);
+
+  String tmpNow = "";
+  tmpNow += String(newtime->tm_mday);
+  tmpNow += "-";
+  tmpNow += String(newtime->tm_mon + 1);
+  tmpNow += "-";
+  tmpNow += String(newtime->tm_year + 1900);
+  return tmpNow;
+}
+```
+โดยวิธีเรียกใช้คือ `Date();`
+
 ### 13.Library EEPROM.h
 ไลบารี่นี้มีอยู่แล้วใน Arduino IDE อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
 EEPROM เป็นหน่วยความจำขนาดเล็กที่จะเก็บไว้ถึงแม้จะปิดบอร์ดก็ตาม ไลบารี่นี้จะช่วยในการอ่านและเขียน EEPROM โดยคำสั่งที่ใช้มีดังนี้
