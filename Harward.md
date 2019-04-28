@@ -30,9 +30,67 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ### 4.Library DallasTemperature.h
 ### 5.Library Adafruit_Sensor.h
 ### 6.Library Adafruit_BME280.h
-### 7.Library Adafruit_GFX.h
-### 8.Library Adafruit_SSD1306.h
-### 9.Library Microgear.h
+### 7.Library Adafruit_SSD1306.h และ Library Adafruit_GFX.h
+เป็นไลบารี่สำหรับจอ OLED ที่ใช้ไดฟ์เวอร์ SSD1306 จอแสดงผล OLED สามารถต่อสายสัญญาณได้ทั้งแบบ I2C และ SPI
+ไลบารี่นี้ ควรใช้คู่กับไลบารี่ Wire.h
+
+ในการอ้างอิง Library จะต้องอ้างอิงถึง Wire ถ้าต่อสายสัญญาณแบบ I2C และอ้างอิงถึง SPI.h ถ้าต่อสายสัญญาณแบบ SPI
+```
+#include <SPI>
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+```
+
+สร้างตัวแปร display เพื่อกำหนดพารามิเตอร์
+```
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
+```
+* SCREEN_WIDTH = ความกว้างของจอ OLED
+* SCREEN_HEIGHT = ความสูงของจอ OLED
+* &Wire = กำหนดว่าเป็นการต่อสัญญาณแบบ Wire
+* OLED_RESET = Pin Reset
+
+ในเริ่มต้น ต้องทำการ begin() ก่อน
+```
+  if(!display.begin(SSD1306_SWITCHCAPVCC, 0x3D)) { // Address 0x3D for 128x64
+    Serial.println(F("SSD1306 allocation failed"));
+    for(;;); // ถ้ายังเชื่อมต่อไม่ได้ ให้ทำการวน loop
+  }
+```
+* SSD1306_SWITCHAPVCC = เป็นค่าคงที่ที่ระบุประเภทของแหล่งพลังงานไปยังไลบรารี
+* Ox3D = Address ของ OLED 128x64
+
+เมื่อต้องการเคลียร์หน้าจอให้ว่าง สามารภใช้คำสั่งดังนี้
+```
+display.clearDisplay();
+```
+ถ้าต้องการเปลี่ยนขนานของตัวอักษร สามารถใช้คำสั่งดังนี้
+```
+display.setTextSize(1);
+```
+ถ้าต้องการเปลี่ยนสีตัวอักษร สามารถใช้คำสั่งดังนี้
+```
+display.setTextColor(WHITE);
+```
+
+การเริ่มต้นตัวอักษรสามารถใช้คำสั่งดังนี้ โดยมีพารามิเตอร์ Top ,Left ตามลำดับ
+```
+display.setCursor(0, 0); // 0, 0 คือเริ่มจากบนสุด และซ้ายสุด
+```
+
+การวาดตัวอักษรสามารถเขียนได้ดังนี้
+```
+display.println("Text"); //ขึ้นบรรทัดใหม่
+display.print("Text"); //ไม่ขึ้นบรรทัดใหม่
+```
+
+เมื่อต้องการเขียนหน้าจอ ให้ทำการ display() ไว้ขั้นตอนสุดท้าย
+```
+display.display();
+```
+[![128x64-tiny-oled-led-display.jpg](https://i.postimg.cc/wTxr4fT7/128x64-tiny-oled-led-display.jpg)](https://postimg.cc/fkF5JvdN)
+### 8.Library Microgear.h
 ไลบารี่นี้ เป็นไลบารี่ของ NETPIE ที่เป็น Platfrom IOT โดยคำสั่งที่ใช้มีดังนี้
 เริ่มต้นให้สร้าง microgear
 
@@ -143,7 +201,7 @@ void onMsghandler(char *topic, uint8_t* msg, unsigned int msglen) {
 }
 ```
 
-### 10.Library TridentTD_LineNotify.h
+### 9.Library TridentTD_LineNotify.h
 TridentTD_LineNotify เป็นไลบรารี่สำหรับส่งเตือนเข้า Line Notify โดยสามารถใช้ได้กับ ESP8266 และ ESP32
 สามารถส่งได้ทั้ง ข้อความ สติ๊กเกอร์ และ รูปภาพด้วย URL ได้
 ความสามารถในการส่ง หากส่งไม่สำเร็จจะพยายามส่งให้ใหม่อัตโนมัติ 3 ครั้ง
@@ -155,7 +213,7 @@ LINE.setToken(.....) //กำหนด Token
 
 LINE.notify(.....) //คำสั่งส่งข้อความ
 ```
-### 11.Library Ultrasonic.h
+### 10.Library Ultrasonic.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับควบคุม Ultrasonic HC-SR04 โดยมีคำสั่งที่ใช้ดังนี้
 ```
 #include <Ultrasonic.h> //อ้างอิง Library
@@ -171,7 +229,7 @@ ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่
 
 [![71bn1j4-Kz-VL-SX425.jpg](https://i.postimg.cc/tRv51dBH/71bn1j4-Kz-VL-SX425.jpg)](https://postimg.cc/yW99tRqf)
 
-### 12.Library time.h
+### 11.Library time.h
 ไลบารี่นี้เป็นไลบารี่เวลา จะใช้ไลบารี่นี้เพื่อดึงเวลาจาก sever
 ```
 #include <time.h> //อ้างอิง Library
@@ -218,7 +276,7 @@ String Date() {
 ```
 โดยวิธีเรียกใช้คือ `Date();`
 
-### 13.Library EEPROM.h
+### 12.Library EEPROM.h
 ไลบารี่นี้มีอยู่แล้วใน Arduino IDE อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
 EEPROM เป็นหน่วยความจำขนาดเล็กที่จะเก็บไว้ถึงแม้จะปิดบอร์ดก็ตาม ไลบารี่นี้จะช่วยในการอ่านและเขียน EEPROM โดยคำสั่งที่ใช้มีดังนี้
 
@@ -233,7 +291,7 @@ EEPROM.write(... , ...) //เขียนค่า EEPROM โดยใส่พ�
 
 EEPROM.commit() //เป็นการบันทึกค่าลงใน EEPROM (ต้องใช้คำสั่งนี้ทุกครั้งที่มีกร EEPROM.write(... , ...))
 ```
-### 14.Library BH1750.h
+### 13.Library BH1750.h
 ไลบารี่นี้ เป็นไลบารี่ที่เก็บคำสั่งในการใช้งานของ BH1750 เอาไว้ โดยมีคำสั่งที่ใช้ดังนี้
 
 ```
