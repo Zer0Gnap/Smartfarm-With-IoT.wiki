@@ -33,13 +33,13 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/R0ZRXpck/1556451432466.jpg' border='0' alt='1556451432466'/></a>
 
 
-#### `microgear.connect(APPID);` 
+#### ```microgear.connect(APPID);``` 
 ###### การเชื่อมต่อ NETPIE ด้วย microgear
 * `APPID` คือ Application เป้าหมายที่microgearจะเชื่อมต่อ
 
 
-#### `microgear.publish (topic, message)` 
+#### ```microgear.publish (topic, message)``` 
 ###### เป็นการส่งข้อความแบบไม่เจาะจงผู้รับ ซึ่งจะมีแต่ microgear ที่ subscribe topoic นี้เท่านั้น ที่จะได้รับข้อความ
 * `topic` string - ชื่อของ topic ที่ต้องการจะส่งข้อความไปถึง
 * `message` string|number|object - ข้อความ
-#### `void microgear.subscribe (topic)`
+#### ```void microgear.subscribe (topic)```
