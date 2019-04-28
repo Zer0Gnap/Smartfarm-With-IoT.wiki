@@ -46,4 +46,6 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 ###### ใช้subscribe เพื่อรับ message ของ topic ที่สนใจ
 * `topic`  -topic ที่สนใจ
 #### ```microgear.on (event, callback)``` 
-###### microgearจะมีการทำงานแบบ Event ต่างๆ แล้วจึงไปเรียก function ที่กำหนดไว้
+###### การทำงาน microgear จะเป็น Event แล้วจึงไปเรียก function ที่กำหนดไว้
+* `event` = ชื่อของ Event
+* `callback` = callback ฟังก์ชัน
