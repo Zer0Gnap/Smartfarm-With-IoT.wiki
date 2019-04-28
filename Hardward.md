@@ -34,6 +34,7 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ***
 
 ### 4.Library DallasTemperature.h
+ไลบารี่ที่บรรจุคำสั่งสำหรับใช้ติดต่อกับ เซนเซอร์ Dallas เพื่อวัดอุณหูมิ 
 
 ***
 ### 5.Library Adafruit_Sensor.h
@@ -115,6 +116,7 @@ bme.readAltitude(SEALEVELPRESSURE_HPA);
 ```
 bme.readHumidity();
 ```
+[![13676-01.jpg](https://i.postimg.cc/tgJtMNDb/13676-01.jpg)](https://postimg.cc/kVrbV8kY)
 
 ***
 
