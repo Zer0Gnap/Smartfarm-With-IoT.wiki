@@ -24,6 +24,7 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 * MISO = สายที่ช้รับสัญญาณจากตัวลูก
 * SCK = เป็นสายควบคุมจังหวะการรับ–ส่งข้อมูล
 * CS = เป็นสายใช้ควบคุมอุปกรณ์ที่ต้องการจะคุยด้วย
+[![350px-SPI-three-slaves-svg.png](https://i.postimg.cc/Wpn2Hg4W/350px-SPI-three-slaves-svg.png)](https://postimg.cc/HjrDJJXX)
 
 ***
 
