@@ -34,3 +34,8 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 
 #### `microgear.connect(APPID);` การเชื่อมต่อ NETPIE ด้วย microgear
 * `APPID` คือ Application เป้าหมายที่microgearจะเชื่อมต่อ
+
+
+#### `microgear.publish (topic, message)` ถ้าต้องการส่งข้อความแบบไม่เจาะจงผู้รับ สามารถใช้ฟังชั่น publish ไปยัง topic ที่กำหนดได้ ซึ่งจะมีแต่ microgear ที่ subscribe topoic นี้เท่านั้น ที่จะได้รับข้อความ
+* `topic` string - ชื่อของ topic ที่ต้องการจะส่งข้อความไปถึง
+* `message` string|number|object - ข้อความ
