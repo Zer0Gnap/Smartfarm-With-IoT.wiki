@@ -34,7 +34,9 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ***
 
 ### 4.Library DallasTemperature.h
-ไลบารี่ที่บรรจุคำสั่งสำหรับใช้ติดต่อกับ เซนเซอร์ Dallas เพื่อวัดอุณหูมิ 
+ไลบารี่ที่บรรจุคำสั่งสำหรับใช้ติดต่อกับ เซนเซอร์ Dallas เพื่อวัดอุณหูมิ การต่อสัญญาร เป็นแบบ 1-Wire สื่อสารสายเดี่ยว
+
+การอ้างอิง Library 
 
 ***
 ### 5.Library Adafruit_Sensor.h
