@@ -40,6 +40,7 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ไลบารี่นี้ เอาไว้ใช้กับชิบจำพวกเซนเซอร์ ซึ่งรวบรวมข้อมูลเซนเซอร์หลายๆตัวไว้แล้ว ทำให้ไม่ต้องสร้างไดฟ์เวอร์ใหม่ และลดการเกิดความผิดพลาดและไม่เสียเวลา
 ด้วยการลดข้อมูลทั้งหมดให้อยู่ใน Library และหน่วย SI ที่ได้มาตรฐานสำหรับแต่ละตระกูล Library นี้ จะทำให้การสลับรุ่นเซนเซอร์ที่มีผลกระทบกับระบบได้ ช่วยลดความเสี่ยงและปัญหาของความพร้อมใช้งานของเซนเซอร์และการเข้ารหัสซ้ำ
 โดยเซนเซอร์ที่ใช้ร่วมกับ Adafruit_Sensor.h ได้แก่
+
 **Sensor วัดการเร่งความเร็ว**
 * ADXL345
 * LSM303DLHC
@@ -71,7 +72,49 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ***
 
 ### 6.Library Adafruit_BME280.h
-เป็นไลบารี่ของที่วัดอุณหภูมิ ความชื้น และความดันอาการ
+เป็นไลบารี่ของ BME280 (อุณหภูมิ ความชื้น และความดันอาการ) สามารถต่อสายสัญญาณได้ทั้งรูปแบบ Wire และ SPI
+
+ในการอ้างอิง Library จะต้องอ้างอิงถึง Wire ถ้าต่อสายสัญญาณแบบ I2C และอ้างอิงถึง SPI.h ถ้าต่อสายสัญญาณแบบ SPI
+```
+#include <Wire.h>
+#include <SPI.h>
+#include <Adafruit_Sensor.h>
+#include <Adafruit_BME280.h>
+```
+
+สร้างตัวแปร bme เพื่อกำหนดพารามิเตอร์ โดยแบ่งได้เป็น 3 อย่างดังนี้
+```
+Adafruit_BME280 bme; // I2C
+Adafruit_BME280 bme(BME_CS); // hardware SPI
+Adafruit_BME280 bme(BME_CS, BME_MOSI, BME_MISO, BME_SCK); // software SPI
+```
+เริ่มต้น ทำการ begin() ก่อน
+```
+if (!bme.begin()) {
+   Serial.println("Could not find a valid BME280 sensor, check wiring!");
+   while (1);
+}
+```
+
+ทำการวัดอุณหภูมิ หน่วยเป็นองศาเซลเซียส
+```
+bme.readTemperature();
+```
+
+ทำการวัดความดันอากาศ หน่วยเป็น Pascals
+```
+bme.readPressure();
+```
+
+ทำการวัดระดับความสูง หน่วยเป็นเมตร
+```
+bme.readAltitude(SEALEVELPRESSURE_HPA);
+```
+
+ทำการวัดความชื้นอากาศ หน่วยเป็นเปอร์เซน
+```
+bme.readHumidity();
+```
 
 ***
 
