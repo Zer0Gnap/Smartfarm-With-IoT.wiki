@@ -42,4 +42,5 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 ###### เป็นการส่งข้อความแบบไม่เจาะจงผู้รับ ซึ่งจะมีแต่ microgear ที่ subscribe topoic นี้เท่านั้น ที่จะได้รับข้อความ
 * `topic` string - ชื่อของ topic ที่ต้องการจะส่งข้อความไปถึง
 * `message` string|number|object - ข้อความ
-#### ```void microgear.subscribe (topic)```
+#### ```microgear.subscribe (topic)```
+###### ใช้subscribe เพื่อรับ message ของ topic ที่สนใจ
