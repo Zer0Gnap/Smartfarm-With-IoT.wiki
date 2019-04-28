@@ -41,7 +41,7 @@ microgear.init(KEY, SECRET, ALIAS);
 ```
 * KEY = เป็นคีย์ที่ได้มาจากการเว็บ netpie.io
 * SECRET = เป็นคีย์ลับ ใช้ประกอบการยืนยันตัวตน
-* ALIAS = เป็นชื่อเล่นให้ microgear ตั้วนี้ เพื่อให้อ้างถึง
+* ALIAS = เป็นชื่อเล่นให้ microgear เพื่อให้อ้างถึง
 
 การเชื่อมต่อ NETPIE จะต้องให้ microgear ทำการเชื่อมต่อ โดยใช้คำสั่ง
 
@@ -49,6 +49,45 @@ microgear.init(KEY, SECRET, ALIAS);
 microgear.connect(APPID);
 ```
 * APPID = กลุ่มของ Application ที่ microgear ทำการเชื่อมต่อ
+
+microgear สามารถตั้งชื่อเล่นหรือนามแฝงของตัวเองได้ ซึ่งสามารถให้ microgear ตัวอื่นสามารถสื่อสานได้ผ่านทางฟังก์ชั้น chat() และชื่อดังกล่าวจะปรากฏหน้าจัดการ key บน NETPIE อัตโนมัติ
+```
+microgear.setAlias(ALIAS);
+```
+* ALIAS = เป็นชื่อเล่นให้ microgear เพื่อให้อ้างถึง
+
+microgear สามารถตรวจเช็คสถานะในการเชื่อมต่อ NETPIE ได้ โดยจะ return ค่า เป็น true หรือ false
+```
+microgear.connected();
+```
+เพื่อคงสภาพการเชื่อมต่อ NETPIE ไว้ จำเป็นจะต้องใช้ฟังก์ชัน loop() ในการคงสภาพ และควรเอาไว้ใน arduino loop()
+```
+void loop(){
+   if(microgear.connectes()){
+      microgear.loop();
+   }//end if
+}//end void loop()
+```
+microgear สามารถส่งข้อความไปยัง microgear ตัวอื่นได้
+```
+microgear.chat(GEARNAME, message);
+```
+* GEARNAME = ชื่อเล่นหรือนามแฝง microgear ที่จะส่งข้อความให้
+* message = ข้อความทที่ต้องการจะส่ง
+
+ในกรณีอยากส่งข้อความแบบไม่เจาะจงผู้รับ สามารถใช้ pulish ในการส่งไปหา topic ได้ microgear ที่ subscribe topic นี้ไว้ จะได้รับข้อความ
+```
+microgear.publish (topic, message, [retained]);
+```
+* topic = ชื่อของ topic ที่ต้องการจะส่งข้อความไปถึง
+* message = ข้อความที่จะส่ง
+* [retained] = ต้องการให้ retian ข้อความหรือไม่ ต้องการใส่ true ถ้าไม่ต้องการใส่ false (พารามิเตอร์นี้ ถ้าไม่ใส่จะเป็นค่าเริ่มต้น = false)
+
+ถ้า microgear สนใจ topic ใดโดยเฉพาะ สามารถให้ฟังก์ชัน subscribe() ในการรับ message ของ topic นั้นที่เข้ามา
+```
+microgear.subscribe(topic);
+```
+* topic = ชื่อของ topic ที่สนใจ
 
 microgear จะมีการทำงานแบบ Event คือเป็นการตอบสนองต่อ Event ต่างๆ ด้วยการเขียน function มารองรับดังนี้
 
@@ -92,7 +131,7 @@ void onFoundgear(char *attribute, uint8_t* msg, unsigned int msglen) {
 }
 ```
 
-**Event** : message เมื่อ topic ที่ทำการ subscribe มี massage เข้ามา
+**Event** : message เมื่อมี message เขามาหรือ topic ที่ทำการ subscribe มี massage เข้ามา
 ```
 microgear.on(MESSAGE,onMsghandler);
 
