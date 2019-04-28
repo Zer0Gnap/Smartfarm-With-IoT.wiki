@@ -69,5 +69,4 @@ TridentTD_LineNotify เป็นไลบรารี่สำหรับส�
 
 `Wire.begin() //กำหนดขา SDA SCL ถ้าไม่กำหนดค่าอะไรเลย SDA,SCL จะใช้ขาของ Pinout`
 
-[![BH17050.jpg](https://i.postimg.cc/ryDhNY0p/BH17050.jpg)](https://postimg.cc/NLw7gDxh)
-
+[![BH17050.jpg](https://i.postimg.cc/jScQbzw9/BH17050.jpg)](https://postimg.cc/mPcF31SN)
