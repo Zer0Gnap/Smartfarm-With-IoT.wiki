@@ -33,3 +33,4 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 
 
 #### `microgear.connect(APPID);` การเชื่อมต่อ NETPIE ด้วย microgear
+* `APPID` เป็นค่า App ID เป้าหมายที่จะเชื่อมต่อ
