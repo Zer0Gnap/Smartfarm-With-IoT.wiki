@@ -29,3 +29,4 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 * `secret` - เป็น secret ของ key ซึ่งจะใช้ประกอบในกระบวนการยืนยันตัวตน
 * `alias`  - เป็นการตั้งชื่อเรียก จะใส่ใน`alias` หรือ `setAlias()`ภายหลังก็ได้
 
+`microgear.connect(APPID);` การเชื่อมต่อ NETPIE ด้วย microgear
