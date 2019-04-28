@@ -22,7 +22,7 @@
 
 ## Libary
 ### 1.microgear libary
-microgear เป็น client library ของ NETPIE ที่เปลี่ยน web browser ให้เป็น microgear เพื่อสื่อสารกับmicrogearในplatformอื่นๆ เช่น  arduino, raspberry pi หรือ computer สามารถนำmicrogear libaryไปพัฒนาIOT console หรือ mobile application โดยการเขียนภาษา HTML/JavaScript เพื่อการพัฒนา IOT application   โดย microgear รองรับweb browserดังต่อไปนี้  Chrome,Firefox,Opera,Safari,Internet Explorer,Edge
+microgear เป็น client library ของ NETPIE ที่เปลี่ยน web browser ให้เป็น microgear เพื่อสื่อสารกับmicrogear ใน platform อื่นๆ เช่น  arduino, raspberry pi หรือ computer สามารถนำmicrogear libaryไปพัฒนาIOT console หรือ mobile application โดยการเขียนภาษา HTML/JavaScript เพื่อการพัฒนา IOT application   โดย microgear รองรับweb browserดังต่อไปนี้  Chrome,Firefox,Opera,Safari,Internet Explorer,Edge
 
 #### `Microgear.create ( key, secret, [alias] )`  
 ###### เป็นการสร้าง microgear
