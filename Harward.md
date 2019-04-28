@@ -2,7 +2,11 @@
 ### 1.Library Wire.h
 ในการใช้งานการเชื่อมต่อแบบ I2C จะใช้งานผ่านไลบารี่ Wire.h เสมอ โดยเริ่มต้นจะต้องเรียกใช้ Wire.begin() เพื่อกำหนดขาของ SCL, SDA ซึ่งมีรูปแบบการใช้ดังนี้
 
-`void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);`
+```
+#include <Wire.h> //อ้างอิง Library
+
+void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
+```
 * int sda = หมายเลข GPIO ที่ต้องการจะใช้เป็นขา SDA (ค่าเริ่มต้น = -1)
 * int scl = หมายเลข GPIO ที่ต้องการจะใช้เป็นขา SCL (ค่าเริ่มต้น = -1)
 * long frequency = ความเร็วในการส่งข้อมูล (ค่าเริ่มต้น = 100kHz)
@@ -29,44 +33,139 @@
 ### 7.Library Adafruit_GFX.h
 ### 8.Library Adafruit_SSD1306.h
 ### 9.Library Microgear.h
+ไลบารี่นี้ เป็นไลบารี่ของ NETPIE ที่เป็น Platfrom IOT โดยคำสั่งที่ใช้มีดังนี้
+เริ่มต้นให้สร้าง microgear
+
+```
+microgear.init(KEY, SECRET, ALIAS);
+```
+* KEY = เป็นคีย์ที่ได้มาจากการเว็บ netpie.io
+* SECRET = เป็นคีย์ลับ ใช้ประกอบการยืนยันตัวตน
+* ALIAS = เป็นชื่อเล่นให้ microgear ตั้วนี้ เพื่อให้อ้างถึง
+
+การเชื่อมต่อ NETPIE จะต้องให้ microgear ทำการเชื่อมต่อ โดยใช้คำสั่ง
+
+```
+microgear.connect(APPID);
+```
+* APPID = กลุ่มของ Application ที่ microgear ทำการเชื่อมต่อ
+
+microgear จะมีการทำงานแบบ Event คือเป็นการตอบสนองต่อ Event ต่างๆ ด้วยการเขียน function มารองรับดังนี้
+
+```
+void microgear.on (event, callback)
+```
+* event = ชื่อของ Event
+* callback = callback ฟังก์ชัน
+
+**Event** : connect เมื่ออุปกรณ์เชื่อมต่อกับ NETPIE สำเร็จ
+```
+microgear.on(CONNECTED, onConnected); //ประกาศฟังก์ชัน
+
+void onConnected(char *attribute, uint8_t* msg, unsigned int msglen) {
+  Serial.println("Connected to NETPIE...");
+  microgear.setAlias(ALIAS);
+}
+```
+
+**Event** : absent เมื่อมีอุปกรณ์อื่นตัดขาดการเชื่อมต่อ NETPIE
+```
+microgear.on(ABSENT,onLostgear);
+
+void onLostgear(char *attribute, uint8_t* msg, unsigned int msglen) {
+    Serial.print("Lost member --> ");
+    for (int i=0; i<msglen; i++)
+        Serial.print((char)msg[i]);
+    Serial.println();
+}
+```
+
+**Event** : present เมื่อมีอุปกรณ์อื่นทำการเชื่อมต่อ NETPIE
+```
+microgear.on(PRESENT,onFoundgear);
+
+void onFoundgear(char *attribute, uint8_t* msg, unsigned int msglen) {
+    Serial.print("Found new member --> ");
+    for (int i=0; i<msglen; i++)
+        Serial.print((char)msg[i]);
+    Serial.println();  
+}
+```
+
+**Event** : message เมื่อ topic ที่ทำการ subscribe มี massage เข้ามา
+```
+microgear.on(MESSAGE,onMsghandler);
+
+
+void onMsghandler(char *topic, uint8_t* msg, unsigned int msglen) {
+    Serial.print("Incoming message --> ");
+    msg[msglen] = '\0';
+    Serial.println((char *)msg);
+}
+```
+
 ### 10.Library TridentTD_LineNotify.h
 TridentTD_LineNotify เป็นไลบรารี่สำหรับส่งเตือนเข้า Line Notify โดยสามารถใช้ได้กับ ESP8266 และ ESP32
 สามารถส่งได้ทั้ง ข้อความ สติ๊กเกอร์ และ รูปภาพด้วย URL ได้
 ความสามารถในการส่ง หากส่งไม่สำเร็จจะพยายามส่งให้ใหม่อัตโนมัติ 3 ครั้ง
 
-`LINE.setToken(.....) //กำหนด Token`
+```
+#include <TridentTD_LineNotify.h> //อ้างอิง Library
 
-`LINE.notify(.....) //คำสั่งส่งข้อความ`
+LINE.setToken(.....) //กำหนด Token
+
+LINE.notify(.....) //คำสั่งส่งข้อความ
+```
 ### 11.Library Ultrasonic.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับควบคุม Ultrasonic HC-SR04 โดยมีคำสั่งที่ใช้ดังนี้
+```
+#include <Ultrasonic.h> //อ้างอิง Library
 
-`Ultrasonic ultrasonic(12,13); //กำหนดตัวแปร และกำหนดค่าพารามิเตอร์ Trig และ Echo ตามลำดับ`
+Ultrasonic ultrasonic(12,13); //กำหนดตัวแปร และกำหนดค่าพารามิเตอร์ Trig และ Echo ตามลำดับ
 
-`ultrasonic.read() //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM`
+ultrasonic.read() //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM
 
-`ultrasonic.read(CM) //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM`
+ultrasonic.read(CM) //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM
 
-`ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่า หน่วยเป็น inches`
+ultrasonic.read(INC) //ฟังก์ชันในการอ่านค่า หน่วยเป็น inches
+```
 
 [![71bn1j4-Kz-VL-SX425.jpg](https://i.postimg.cc/tRv51dBH/71bn1j4-Kz-VL-SX425.jpg)](https://postimg.cc/yW99tRqf)
 
 ### 12.Library time.h
 ### 13.Library EEPROM.h
+ไลบารี่นี้มีอยู่แล้วใน Arduino IDE อยู่แล้ว ไม่ต้องติดตั้งเพิ่ม
+EEPROM เป็นหน่วยความจำขนาดเล็กที่จะเก็บไว้ถึงแม้จะปิดบอร์ดก็ตาม ไลบารี่นี้จะช่วยในการอ่านและเขียน EEPROM โดยคำสั่งที่ใช้มีดังนี้
+
+```
+#include <EEPROM.h> //อ้างอิง Library
+
+EEPROM.begin(EEROM.length()) //เริ่มต้น EEPROM โดยใส่ค่าพารามิเตอร์เป็นขนาดของ EEPROM
+
+EEPROM.read(...) //อ่านค่าใน EEPROM โดยใส่พารามิเตอร์เป็น Address ที่อยู่ของข้อมูล
+
+EEPROM.write(... , ...) //เขียนค่า EEPROM โดยใส่พารามิเตอร์เป็น Address , ข้อมูล ตามลำดับ
+
+EEPROM.commit() //เป็นการบันทึกค่าลงใน EEPROM (ต้องใช้คำสั่งนี้ทุกครั้งที่มีกร EEPROM.write(... , ...))
+```
 ### 14.Library BH1750.h
 ไลบารี่นี้ เป็นไลบารี่ที่เก็บคำสั่งในการใช้งานของ BH1750 เอาไว้ โดยมีคำสั่งที่ใช้ดังนี้
 
-`#include <BH1750.h> //อ้างอิง Library`
+```
+#include <BH1750.h> //อ้างอิง Library
 
-`BH1750 lightmeter; //กำหนดตัวแปร`
+BH1750 lightmeter; //กำหนดตัวแปร
 
-`lightmeter.begin() //ทำการ Set up BH1750`
+lightmeter.begin() //ทำการ Set up BH1750
 
-`lightmeter.readLightLevel() //อ่านค่าแสงโดยค่าที่ได้เป็นค่า lux`
+lightmeter.readLightLevel() //อ่านค่าแสงโดยค่าที่ได้เป็นค่า lux
+```
 
 ในการใช้ไลบารี่นี้ จำเป็นจะต้องใช้ไลบารี่ Wire.h ด้วย เพราะเป็นการเชื่อมต่อแบบ I2C โดยมีคำสั่งที่ใช้ดังนี้
 
-`#include <Wire.h> //อ้างอิงถึง Library`
+```
+#include <Wire.h> //อ้างอิงถึง Library
 
-`Wire.begin() //กำหนดขา SDA SCL ถ้าไม่กำหนดค่าอะไรเลย SDA,SCL จะใช้ขาของ Pinout`
-
+Wire.begin() //กำหนดขา SDA SCL ถ้าไม่กำหนดค่าอะไรเลย SDA,SCL จะใช้ขาของ Pinout
+```
 [![BH17050.jpg](https://i.postimg.cc/jScQbzw9/BH17050.jpg)](https://postimg.cc/mPcF31SN)
