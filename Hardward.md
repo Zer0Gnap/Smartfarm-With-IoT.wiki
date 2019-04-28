@@ -36,7 +36,32 @@ void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);
 ### 4.Library DallasTemperature.h
 ไลบารี่ที่บรรจุคำสั่งสำหรับใช้ติดต่อกับ เซนเซอร์ Dallas เพื่อวัดอุณหูมิ การต่อสัญญาร เป็นแบบ 1-Wire สื่อสารสายเดี่ยว
 
-การอ้างอิง Library 
+การอ้างอิง Library DallasTemperature.h จำเป็นต้องอ้างอิง Library OneWire.h ด้วย เนื่องจาก Dallas ต่อสายสัญญาณแบบ 1-Wire
+```
+#include <OneWire.h>
+#include <DallasTemperature.h>
+```
+
+ทำการตั้งค่า Pin ที่จะใช้เป็น Pin สื่อสาร 1-Wire
+```
+OneWire oneWire(ONE_WIRE_BUS);
+```
+
+สร้างตัวแปร Dallas เพื่อกำหนดพารามิเตอร์ โดยพารามิเตอร์ต้องเป็น Pin 1-Wire
+```
+DallasTemperature sensors(&oneWire);
+```
+
+ทำการ begin() Dallas
+```
+sensors.begin();
+```
+
+ทำการวัดอุณหภูมิ หน่วยเป็นองศาเซลเซียส ได้ดังนี้
+```
+sensors.requestTemperatures();
+```
+[![Temperature-Sensor-Dallas-Pinout-Diagram-2.jpg](https://i.postimg.cc/x1Vb3Lps/Temperature-Sensor-Dallas-Pinout-Diagram-2.jpg)](https://postimg.cc/56p0xQVv)
 
 ***
 ### 5.Library Adafruit_Sensor.h
@@ -218,8 +243,8 @@ microgear.connected();
 void loop(){
    if(microgear.connectes()){
       microgear.loop();
-   }//end if
-}//end void loop()
+   }
+}
 ```
 microgear สามารถส่งข้อความไปยัง microgear ตัวอื่นได้
 ```
