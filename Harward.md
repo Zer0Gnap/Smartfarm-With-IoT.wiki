@@ -1,9 +1,10 @@
 # Hardware
 ### 1.Library Wire.h
 ในการใช้งานการเชื่อมต่อแบบ I2C จะใช้งานผ่านไลบารี่ Wire.h เสมอ โดยเริ่มต้นจะต้องเรียกใช้ Wire.begin() เพื่อกำหนดขาของ SCL, SDA ซึ่งมีรูปแบบการใช้ดังนี้
+
 `void Wire.begin(int sda = -1, int scl = -1,long frequency = 100000);`
 * int sda = หมายเลข GPIO ที่ต้องการจะใช้เป็นขา SDA (ค่าเริ่มต้น = -1)
-* int scl = หมายเชข GPIO ที่ต้องการจะใช้เป็นขา SCL (ค่าเริ่มต้น = -1)
+* int scl = หมายเลข GPIO ที่ต้องการจะใช้เป็นขา SCL (ค่าเริ่มต้น = -1)
 * long frequency = ความเร็วในการส่งข้อมูล (ค่าเริ่มต้น = 100kHz)
 
 หากไม่มีการกำหนดค่าในพารามิเตอร์ sda และ scl โปรแกรมจะใช้ขาตาม Pinout ซึ่ง ESP32 จะใช้ขา GPIO22 เป็นขา SCL และขา GPIO21 เป็นขา SDA
@@ -39,7 +40,7 @@ TridentTD_LineNotify เป็นไลบรารี่สำหรับส�
 ### 11.Library Ultrasonic.h
 เป็นไลบารี่ที่บรรจุ Source Code คำสั่งสำหรับควบคุม Ultrasonic HC-SR04 โดยมีคำสั่งที่ใช้ดังนี้
 
-`Ultrasonic ultrasonic(12,13); //กำหนดตัวแปล และกำหนดค่าพารามิเตอร์ Trig และ Echo ตามลำดับ`
+`Ultrasonic ultrasonic(12,13); //กำหนดตัวแปร และกำหนดค่าพารามิเตอร์ Trig และ Echo ตามลำดับ`
 
 `ultrasonic.read() //ฟังก์ชันในการอ่านค่า หน่วยเป็น CM`
 
@@ -50,3 +51,19 @@ TridentTD_LineNotify เป็นไลบรารี่สำหรับส�
 ### 12.Library time.h
 ### 13.Library EEPROM.h
 ### 14.Library BH1750.h
+ไลบารี่นี้ เป็นไลบารี่ที่เก็บคำสั่งในการใช้งานของ BH1750 เอาไว้ โดยมีคำสั่งที่ใช้ดังนี้
+
+`#include <BH1750.h> //อ้างอิง Library`
+
+`BH1750 lightmeter; //กำหนดตัวแปร`
+
+`lightmeter.begin() //ทำการ Set up BH1750`
+
+`lightmeter.readLightLevel() //อ่านค่าแสงโดยค่าที่ได้เป็นค่า lux`
+
+ในการใช้ไลบารี่นี้ จำเป็นจะต้องใช้ไลบารี่ Wire.h ด้วย เพราะเป็นการเชื่อมต่อแบบ I2C โดยมีคำสั่งที่ใช้ดังนี้
+
+`#include <Wire.h> //อ้างอิงถึง Library`
+
+`Wire.begin() //กำหนดขา SDA SCL ถ้าไม่กำหนดค่าอะไรเลย SDA,SCL จะใช้ขาของ Pinout`
+
