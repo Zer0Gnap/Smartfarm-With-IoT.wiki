@@ -30,7 +30,7 @@ Protocol : 1-Wire
 ### 3.Capacitive Soil Moisture Sensor v1.2
 เป็นเซนเซอร์เอาไว้วัดความชื้นในดินแบบอนาล็อก สามารถวัดความชื้นในดินรอบๆได้อย่างแม่นยำ
 
-Protocol : 
+Protocol : ADC (Analog to Digital Converter)
 
 ต่อขาสายสัญญาณ ดังนี้
 * VCC -> +5V
