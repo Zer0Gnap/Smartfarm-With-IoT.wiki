@@ -1,0 +1,29 @@
+# การพัฒนาระบบ (Hardware)
+
+1.Wifi Management
+เราเห็นความสำคัญถึงความสะดวกในการเชื่อมต่อ Internet จึงได้ทำ Wifi Management ขึ้นมา
+* เริ่มจากตั้งชื่อและรหัสผ่านในโหมด AP
+
+[![Arp-6-638.jpg](https://i.postimg.cc/c1TpTdXD/Arp-6-638.jpg)](https://postimg.cc/QV9YdZL5)
+
+[![Untitled.png](https://i.postimg.cc/j22YyjnJ/Untitled.png)](https://postimg.cc/Kk6W2xNZ)
+
+* สร้างตัวแปรเพื่อรับ SSID และ Password
+
+[![1556550195389.jpg](https://i.postimg.cc/tgw39nqr/1556550195389.jpg)](https://postimg.cc/WDmFn3Jr)
+
+[![1556550904395.jpg](https://i.postimg.cc/x1yj0w9B/1556550904395.jpg)](https://postimg.cc/cvCGh5gc)
+
+* คำการเซตโหมดของ WiFi เป็นโหมด AP + STA, สร้าง IP, สร้างหน้าเว็บ
+
+[![1556550974346.jpg](https://i.postimg.cc/vHGb0Prz/1556550974346.jpg)](https://postimg.cc/qgDPRxZh)
+
+[![1.png](https://i.postimg.cc/0NVwNM8g/1.png)](https://postimg.cc/yJSdQNgn)
+
+* จากฟังก์ชัน MyWeb() เป็นฟังก์ชั้นในการสร้างหน้าเว็บ และค้นหา SSID ที่อยู่บริเวณรอบๆ
+
+[![Untitled1.png](https://i.postimg.cc/Sx0Hxdd9/Untitled1.png)](https://postimg.cc/F7ZTPj2F)
+
+* เมื่อทำการ Login Wifi ESP32 จะรับค่ามาจาก HTML
+
+[![Untitled2.png](https://i.postimg.cc/tg7BpV6f/Untitled2.png)](https://postimg.cc/qtVsGqjX)
