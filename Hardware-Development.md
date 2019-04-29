@@ -1,7 +1,12 @@
 # การพัฒนาระบบ (Hardware)
 
+**จากการศึกษาข้อมูลเกี่ยวกับ ESP32 แล้ว พบว่าสามารถทำงานได้หลายอย่างและมีประสิทธิภาพ และสิ่งที่ Smartfarm with IOT ได้นำมาใช้ มีดังนี้**
+
 1.Wifi Management
 เราเห็นความสำคัญถึงความสะดวกในการเชื่อมต่อ Internet จึงได้ทำ Wifi Management ขึ้นมา
+
+[![IMG-20190430-014837.jpg](https://i.postimg.cc/J0FMpMKy/IMG-20190430-014837.jpg)](https://postimg.cc/Fk0MRtMm)
+
 * เริ่มจากตั้งชื่อและรหัสผ่านในโหมด AP
 
 [![Arp-6-638.jpg](https://i.postimg.cc/c1TpTdXD/Arp-6-638.jpg)](https://postimg.cc/QV9YdZL5)
@@ -60,4 +65,13 @@
 
 ***
 
-4.
+4.หน้าจอ OLED
+* การแสดงผลหน้าจอ OLED เป็นส่วนหนึ่งในการแจ้งสถานะ Wifi, สถานะ NETPIT, วัน-เวลา และค่าเซนเซอร์ต่างๆ เขียนโค้ดได้ดังนี้
+
+[![1556565088074.jpg](https://i.postimg.cc/YS08H7x2/1556565088074.jpg)](https://postimg.cc/WDR0GQKx)
+
+ได้ผลลัพธ์ดังนี้
+
+[![IMG-20190430-015058.jpg](https://i.postimg.cc/RCd3ctB8/IMG-20190430-015058.jpg)](https://postimg.cc/Rq3VmNqQ)
+
+_หมายเหตุ : เนื่องจากยังไม่ได้ต่อเซนเซอร์ ทำให้ค่าต่างๆไม่เป็นความจริง_
