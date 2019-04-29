@@ -21,15 +21,15 @@
 ### **อุปกรณ์**
 
 * #### Hardware
-1. OLED Display -จอแสดงผลกราฟฟิก
+1. OLED Display >>จอแสดงผลกราฟฟิก
 2. DS18B20 (Dallas Temperature Sensor) >>เซนเซอร์วัดอุณหภูมิในน้ำ
 3. Capacitive Soil Moisture Sensor v1.2 >>เซนเซอร์วัดความชื้นดิน
 4. HC-SR04 (Ultrasonic Sensor) >>เซนเซอร์วัดระยะห่าง
 5. BH1750 (Light Sensor) >>เซนเซอร์วัดความเข้มแสง
 6. BME280 (Temperature-moisture-pressure Sensor) >>เซนเซอร์วัดอุณหภูมิ ความชื้น ความดัน 
-7. Hosting
-8. Regulator
-9. Adapter
+7. Hosting >>เก็บไฟล์เครื่องServer
+8. Regulator >>ควบคุมค่าแรงดันไฟฟ้าให้คงที่
+9. Adapter >>แปลงไฟฟ้ากระแสสลับให้เป็นไฟฟ้ากระแสตรง
 
 * #### Software
 1. arduinoIDE
