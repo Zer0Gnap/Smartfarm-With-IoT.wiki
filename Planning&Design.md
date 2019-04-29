@@ -18,20 +18,20 @@
 * อ่านค่าจาก Sensor(น้ำ อุณหภูมิ ความชื้น ความดัน แสง)
 * เก็บข้อมูลไว้ในDatabaseทุกๆชั่วโมง
 
-#### **อุปกรณ์**
+### **อุปกรณ์**
 
-* ##### Hardware
-1. OLED Display
-2. DS18B20 (Dallas Temperature Sensor)
-3. Capacitive Soil Moisture Sensor v1.2
-4. HC-SR04 (Ultrasonic Sensor)
-5. BH1750 (Light Sensor)
-6. BME280 (Temperature-moisture-pressure Sensor)
+* #### Hardware
+1. OLED Display -จอแสดงผลกราฟฟิก
+2. DS18B20 (Dallas Temperature Sensor) >>เซนเซอร์วัดอุณหภูมิในน้ำ
+3. Capacitive Soil Moisture Sensor v1.2 >>เซนเซอร์วัดความชื้นดิน
+4. HC-SR04 (Ultrasonic Sensor) >>เซนเซอร์วัดระยะห่าง
+5. BH1750 (Light Sensor) >>เซนเซอร์วัดความเข้มแสง
+6. BME280 (Temperature-moisture-pressure Sensor) >>เซนเซอร์วัดอุณหภูมิ ความชื้น ความดัน 
 7. Hosting
 8. Regulator
 9. Adapter
 
-* ##### Software
+* #### Software
 1. arduinoIDE
 2. Atom
 3. FileZilla
