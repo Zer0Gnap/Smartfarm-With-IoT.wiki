@@ -27,5 +27,15 @@
 4. HC-SR04 (Ultrasonic Sensor)
 5. BH1750 (Light Sensor)
 6. BME280 (Temperature-moisture-pressure Sensor)
+7. Hosting
+8. Regulator
+9. Adapter
 
+#### Software
+1. arduinoIDE
+2. Atom
+3. FileZilla
+4. Dreamweaver
+5. Git
+6. SoftwareMySQL
 
