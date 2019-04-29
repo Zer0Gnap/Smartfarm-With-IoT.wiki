@@ -42,3 +42,22 @@
 * สามารถเรียกค่าจากเซนเซอร์ได้ดังนี้
 
 [![1556552609294.jpg](https://i.postimg.cc/SKDj7Jty/1556552609294.jpg)](https://postimg.cc/xkN09T27)
+
+***
+
+3.อ่านค่าเซนเซอร์จาก Dallas Temperature
+* ในการอ่านค่าเซนเซอร์ Dallas จำเป็นต้อง include library ดังนี้
+
+[![1556552976351.jpg](https://i.postimg.cc/tTsS9nKJ/1556552976351.jpg)](https://postimg.cc/hzqbrvPR)
+
+* กำหนดขา Pin ที่จะใช้
+
+[![1556553208459.jpg](https://i.postimg.cc/DwfRt0wJ/1556553208459.jpg)](https://postimg.cc/7fcBzx7w)
+
+* สามารถรับค่าจากเซนเซอร์ได้ดังนี้
+
+[![1556553507432.jpg](https://i.postimg.cc/Hk4stVPr/1556553507432.jpg)](https://postimg.cc/FYz4rsvv)
+
+***
+
+4.
