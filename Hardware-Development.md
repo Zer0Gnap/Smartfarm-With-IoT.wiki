@@ -65,7 +65,18 @@
 
 ***
 
-4.
+4.อ่านค่าเซนเซอร์จาก Ultrasonic
+* ในการอ่านค่าเซนเซอร์ Ultrasonic จำเป็นต้อง include library ดังนี้
+
+[![1556566275079.jpg](https://i.postimg.cc/C5CkTrBs/1556566275079.jpg)](https://postimg.cc/fSLJYKvV)
+
+*สร้างตัวแปรและกำหนดพารามิเตอร์
+
+[![1556566405752.jpg](https://i.postimg.cc/9Mhf5mGs/1556566405752.jpg)](https://postimg.cc/wtwzDd4k)
+
+* สามารถรับค่าจากเซนเซอร์ได้ดังนี้
+
+[![1556566308430.jpg](https://i.postimg.cc/MpHMdpDD/1556566308430.jpg)](https://postimg.cc/9D3QfVsR)
 
 ***
 
