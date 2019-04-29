@@ -21,7 +21,7 @@
 ### **อุปกรณ์**
 
 * #### Hardware
-1. OLED Display >>จอแสดงผลกราฟฟิก
+1. OLED Display >> จอแสดงผลกราฟฟิก
 2. DS18B20 (Dallas Sensor) >> เซนเซอร์วัดอุณหภูมิในน้ำ
 3. Capacitive Soil Moisture Sensor v1.2 >> เซนเซอร์วัดความชื้นดิน
 4. HC-SR04 (Ultrasonic Sensor) >> เซนเซอร์วัดระยะห่าง
@@ -32,10 +32,10 @@
 9. Adapter >> แปลงไฟฟ้ากระแสสลับให้เป็นไฟฟ้ากระแสตรง
 
 * #### Software
-1. arduinoIDE >>ควบคุม microcontroller
-2. Atom >> 
-3. FileZilla
-4. Dreamweaver
-5. Git
-6. SoftwareMySQL
+1. arduinoIDE >> ควบคุม microcontroller
+2. Atom >> Javascript
+3. FileZilla >> นำไฟล์ใส่ Server
+4. Dreamweaver >> PHP
+5. Git >> ส่ง program ไปยัง Hiroku
+6. SoftwareMySQL >> Database
 
