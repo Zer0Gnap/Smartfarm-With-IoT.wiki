@@ -14,9 +14,6 @@
 <a href='https://postimg.cc/8scmmvSb' target='_blank'><img src='https://i.postimg.cc/CMHrYCr9/1556251849374.jpg' border='0' alt='1556251849374'/></a>
 
 
-## Change Your Password
-<a href='https://postimg.cc/RNQ9SQ1L' target='_blank'><img src='https://i.postimg.cc/5NDtms6T/1556380946091.jpg' border='0' alt='1556380946091'/></a>
-
 ***
 
 
