@@ -80,7 +80,25 @@
 
 ***
 
-5.หน้าจอ OLED
+5.การส่งค่าขึ้น Databases
+* ทำการ connect host ก่อน
+
+[![1556568935173.jpg](https://i.postimg.cc/Qxfz7fCz/1556568935173.jpg)](https://postimg.cc/nCQTbYvK)
+
+* ทำการสร้าง URL เพื่อส่งข้อมูลขึ้น Database
+
+[![1556569009249.jpg](https://i.postimg.cc/MKHDCqZs/1556569009249.jpg)](https://postimg.cc/6ysnRsvR)
+
+**จาก ESP32**
+[![1556568039880.jpg](https://i.postimg.cc/Pxdb2kFQ/1556568039880.jpg)](https://postimg.cc/FfnJHwvY)
+
+**ในฐานข้อมูล Databases**
+
+[![1556569707112.jpg](https://i.postimg.cc/rmpgCrm9/1556569707112.jpg)](https://postimg.cc/1gLpy4Dg)
+
+***
+
+6.หน้าจอ OLED
 * การแสดงผลหน้าจอ OLED เป็นส่วนหนึ่งในการแจ้งสถานะ Wifi, สถานะ NETPIT, วัน-เวลา และค่าเซนเซอร์ต่างๆ เขียนโค้ดได้ดังนี้
 
 [![1556565088074.jpg](https://i.postimg.cc/YS08H7x2/1556565088074.jpg)](https://postimg.cc/WDR0GQKx)
