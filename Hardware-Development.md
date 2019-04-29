@@ -27,3 +27,18 @@
 * เมื่อทำการ Login Wifi ESP32 จะรับค่ามาจาก HTML
 
 [![Untitled2.png](https://i.postimg.cc/tg7BpV6f/Untitled2.png)](https://postimg.cc/qtVsGqjX)
+
+***
+
+2.อ่านค่าเซนเซอร์ BME280
+* ในการอ่านค่าเซนเซอร์ เราจำเป็นต้อง include library ดังนี้
+
+[![1556552324572.jpg](https://i.postimg.cc/c1Y0dvMr/1556552324572.jpg)](https://postimg.cc/yWVwPYGH)
+
+* กำหนดขา Pin ที่จะใช้
+
+[![1556552448403.jpg](https://i.postimg.cc/Wb38MkW4/1556552448403.jpg)](https://postimg.cc/MXC1wv8k)
+
+* สามารถเรียกค่าจากเซนเซอร์ได้ดังนี้
+
+[![1556552609294.jpg](https://i.postimg.cc/SKDj7Jty/1556552609294.jpg)](https://postimg.cc/xkN09T27)
