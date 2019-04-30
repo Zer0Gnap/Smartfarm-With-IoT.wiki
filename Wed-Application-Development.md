@@ -21,3 +21,15 @@
 * ค่าที่รับจากSensor
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/qRvSK8B6/1556634739038.jpg' border='0' alt='1556634739038'/></a>
+
+* สภาพอากาศ
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'>nearest woodforest bank</a><br />
+
+* กราฟ
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/SxyxPvDB/1556634804816.jpg' border='0' alt='1556634804816'/></a>
+
+* ตาราง
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/B6xW4qvM/1556634842518.jpg' border='0' alt='1556634842518'/></a>
