@@ -1,5 +1,5 @@
-### ทฤษฏีที่เกี่ยวข้อง
-*** Software
+## ทฤษฏีที่เกี่ยวข้อง
+### Software
 
 
-*** Hardware
+### Hardware
