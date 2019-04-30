@@ -6,7 +6,7 @@
 
 
 ### Express
-คือ framework ที่มีความยืดหยุ่นสูง สามารถเอาไปสร้างเว็บไซต์ธรรมดา หรือจะใช้ทำ Single Page Application โดยใช้ Express เป็นตัว API Server เพื่อรับส่งข้อมูลผ่าน RESTFul ก็สามารถทำได้ เราสามารถติดตั้งได้โดยใช้คำสั่ง `npm install express` ในการติดตั้ง
+คือ framework ที่มีความยืดหยุ่นสูง สามารถเอาไปสร้างเว็บไซต์ธรรมดา หรือจะใช้ทำ Single Page Application โดยใช้ Express เป็นตัว API Server เพื่อรับส่งข้อมูลผ่าน RESTFul ก็สามารถทำได้ เราสามารถติดตั้งได้โดยใช้คำสั่ง `npm install express` ในการติดตั้ง Express
 
 วิธีการ import library
 
@@ -16,7 +16,7 @@
 
 ### Requests
 ใช้ในเรียกการสื่อสารพื้นฐานใน HTTP Protocol เช่น การ GET POST และนอกจากนี้ยังรองรับ HTTPS Protocol เราสามารถติดตั้งได้โดยใช้คำสั่ง    
-`npm install requests` ในการติดตั้ง
+`npm install requests  --save` ในการติดตั้ง Requests
 
 วิธีการ import library
 
@@ -24,5 +24,20 @@
 
 [![Annotation-2019-04-30-123257.png](https://i.postimg.cc/Rhtc0kGQ/Annotation-2019-04-30-123257.png)](https://postimg.cc/4HJKLFDm)
 
-### Body-parser
-ใช้ในการ
+### Body parser
+ใช้ในการช่วยถอดรหัส JSON file เนื่องจาก Express นั้น ไม่สามารถตีความ JSON ใน Body ได้เราสามารถติดตั้งได้โดยใช้คำสั่ง    
+`npm install body-parser --save` ในการติดตั้ง Body parser
+
+วิธีการ import library
+
+`const express = require('body-parser') //เรียกใช้ body-parser`
+
+[![Annotation-2019-04-30-223447.png](https://i.postimg.cc/t46GzQH6/Annotation-2019-04-30-223447.png)](https://postimg.cc/xX9Z0Z8j)
+
+### Microgear
+ใช้ในการสื่อสารระหว่าง MQTT Protocol กับ Node.js เพื่อใช้ในการสื่อสารระหว่าง RESTful API กับ Microcontroller ซึงเป็นบริการของ Netpie ที่เปิดให้ใช้ได้ฟรี เราสมารถดูวิธีใช้งานแบบละเอียดได้จาก https://github.com/netpieio/microgear-nodejs.git ราสามารถติดตั้งได้โดยใช้คำสั่ง    
+`npm install microgear --save` ในการติดตั้ง Microgear
+
+วิธีการ import library
+
+`const express = require('microgear') //เรียกใช้ Microgear`
