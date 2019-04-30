@@ -33,6 +33,10 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/SxyxPvDB/1556634804816.jpg' border='0' alt='1556634804816'/></a>
 
+###### -นำค่าที่อ่านได้จากSensor มาสร้างกราฟ
+
 * #### ตาราง
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/B6xW4qvM/1556634842518.jpg' border='0' alt='1556634842518'/></a>
+
+###### -นำค่าต่างๆที่อ่านได้จากSensor 6 ชั่วโมงล่าสุดมาเปรียบเทียบกัน
