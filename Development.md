@@ -231,7 +231,7 @@ _หมายเหตุ : เนื่องจากยังไม่ได�
 
 ###### -นำค่าที่อ่านได้จากSensor มาสร้างกราฟ
 
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/RZWDCtR9/1556641765600.jpg' border='0' alt='1556641765600'/></a><br /><a href='https://gasstation-nearme.com/open-24-hours'></a><br />
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/4y8YqfQB/1556657517441.jpg' border='0' alt='1556657517441'/></a>
 ##### labels: >> กำหนดค่าที่แกน x
 ##### label: >> ชื่อกราฟ
 ##### data: >> ข้อมูลที่นำไปสร้างกราฟ
