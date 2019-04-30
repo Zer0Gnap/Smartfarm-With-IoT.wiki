@@ -52,4 +52,4 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 #### ```try {$dh = new PDO("mysql:host=$host;dbname=$dbname", $user, $pass); } ``` 
 #### ```catch(PDOException $e) {echo $e->getMessage();}``` 
 
-### 3.<canvas>
+### 3. <canvas>
