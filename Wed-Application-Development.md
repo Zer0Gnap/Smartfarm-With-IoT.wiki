@@ -18,4 +18,6 @@
 
 
 ### 3.Dashboard
+* ค่าที่รับจากSensor
 
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/qRvSK8B6/1556634739038.jpg' border='0' alt='1556634739038'/></a>
