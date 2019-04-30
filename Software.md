@@ -8,6 +8,14 @@
 ### Express
 คือ framework ที่มีความยืดหยุ่นสูง สามารถเอาไปสร้างเว็บไซต์ธรรมดา หรือจะใช้ทำ Single Page Application โดยใช้ Express เป็นตัว API Server เพื่อรับส่งข้อมูลผ่าน RESTFul ก็สามารถทำได้ เราสามารถติดตั้งได้โดยใช้คำสั่ง `npm install express` ในการติดตั้ง
 
+วิธีการ import library
+
 `const express = require('express') //เรียกใช้ express`
 
 ### Requests
+ใช้ในเรียกการสื่อสารพื้นฐานใน HTTP Protocol เช่น การ GET POST และนอกจากนี้ยังรองรับ HTTPS Protocol เราสามารถติดตั้งได้โดยใช้คำสั่ง    
+`npm install requests` ในการติดตั้ง
+
+วิธีการ import library
+
+`const express = require('requests') //เรียกใช้ requests`
