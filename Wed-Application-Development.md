@@ -12,4 +12,5 @@
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/28ZqBpvg/1556607922586.jpg' border='0' alt='1556607922586'/></a>
  
 ใช้คำสั่ง `require` เพื่อเรียกใช้ไฟล์ที่config Database ไว้ ในที่นี้ชื่อ config.php
+
 3.Dashboard
