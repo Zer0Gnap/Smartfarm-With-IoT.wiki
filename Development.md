@@ -207,9 +207,6 @@ _หมายเหตุ : เนื่องจากยังไม่ได�
 
 * ใช้คำสั่ง `require` เพื่อเรียกใช้ไฟล์ที่config Database ไว้ ในที่นี้ชื่อ config.php
 
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/fbXBNFFx/1556657711198.jpg' border='0' alt='1556657711198'/></a>
-
-
 ### 3.Dashboard
 * ค่าที่รับจากSensor
 
