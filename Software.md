@@ -87,7 +87,3 @@
 ในส่วนนี้จะเป็นการแยกข้อความตามหัวข้อที่ได้จากการ subscribe
 
 [![Annotation-2019-05-01-021454.png](https://i.postimg.cc/MpH6hL09/Annotation-2019-05-01-021454.png)](https://postimg.cc/XrM65Qz5)
-
-***
-
-# Web Service
