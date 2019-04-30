@@ -70,3 +70,17 @@ Protocol : I2C
 [![Light-Sensor.png](https://i.postimg.cc/CMDkp724/Light-Sensor.png)](https://postimg.cc/BtSXxT48)
 
 ***
+
+6.BME280
+เป็นเซนเซอร์วัดความชื้น ,อุณหภูมิ ,ความดัน ของอากาศ
+
+Protocol : SPI
+
+ต่อขาสายสัญญาณดังนี้
+* VCC -> +3.3V
+* GND -> GND
+* SDI -> MOSI
+* SDO -> MISO
+* SCK -> SCK
+
+[![BME280.png](https://i.postimg.cc/wTjFchDY/BME280.png)](https://postimg.cc/hhN9KQC2)
