@@ -52,8 +52,8 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 #### ```try {$dh = new PDO("mysql:host=$host;dbname=$dbname", $user, $pass); } ``` 
 #### ```catch(PDOException $e) {echo $e->getMessage();}``` 
 
-### 3.canvas
-`<canvas>`
+### 3.canvas (javascript)
+`<canvas>` -เป็นการวาดออบเจคต์ (ข้อความ รูป กล่องข้อความ) และสามารถตกแต่งออบเจคต์แต่ละตัวได้ใผ่าน CSS (ใส่สีพื้น วาดเส้นขอบ ทำมุมโค้ง) 
 
 ### 4.Javascript chart.js
 
