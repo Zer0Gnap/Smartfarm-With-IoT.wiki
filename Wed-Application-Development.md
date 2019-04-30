@@ -25,6 +25,8 @@
 
 ###### -แสดงค่าที่ Sensor อ่านได้ แล้วส่งไปเก็บไว้ที่ NETPI โดยใช้ libarry microgear เพื่อดึงค่าจาก NETPI มาแสดง
 ###### -รูปภาพที่แสดงดึงมาใช้จาก icon8 https://icons8.com/icons/pack/clothing
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/j2rtf7Kn/1556647431262.jpg' border='0' alt='1556647431262'/></a>
  
 * #### สภาพอากาศ
 
