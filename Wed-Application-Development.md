@@ -5,7 +5,7 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/zDpH1SNP/1556607430613.jpg' border='0' alt='1556607430613'/></a>
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/VNs05mM1/1556611350752.jpg' border='0' alt='1556611350752'/></a>
-* จะทำการสร้างตัวแปร `$host`  `$dbname` `$username` `$password`เพื่อเก็บชื่อ,host,username และ password ของฐานข้อมูลที่ต้องการเชื่อมต่อ
+* จะทำการสร้างตัวแปร `$host`  `$dbname` `$username` `$password`เพื่อเก็บ ชื่อ,host,username และ password ของฐานข้อมูลที่ต้องการเชื่อมต่อ
 * สร้าง object `PDO` เพื่อใช้ในการติดต่อกับ Database
 
 2.สร้างหน้า login
