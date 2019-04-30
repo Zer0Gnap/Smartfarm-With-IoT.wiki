@@ -71,3 +71,7 @@ _หมายเหตุ : เนื่องจากยังไม่ได�
 โดยเราต้องกำหนด APPID , KEY , SECRET KEY , ALIAS ของ NETPIE ก่อน
 
 [![1556640996855.jpg](https://i.postimg.cc/7hjdYDWj/1556640996855.jpg)](https://postimg.cc/H84B6GHt)
+
+
+ทำการ init และ connect
+[![1556641227728.jpg](https://i.postimg.cc/rm7zcRqT/1556641227728.jpg)](https://postimg.cc/qhXpxRtD)
