@@ -43,3 +43,16 @@
 `const express = require('microgear') //เรียกใช้ Microgear`
 
 [![Annotation-2019-04-30-224739.png](https://i.postimg.cc/KYB1gHzc/Annotation-2019-04-30-224739.png)](https://postimg.cc/t1RqKDW8)
+
+หลังจากที่เราเตรียมไฟลล์ในการทำ RESTful API เรียบร้อยแล้วต่อไปเราจะไปเตรียม Cloud Server เพื่อใช้ในการ Deploy ไฟลล์ที่ใช้ในการทำ Line bot โดยในที่นี้เราจะเลือกใช้ Heroku
+* สมัครสมาชิกโดยไปที่ https://www.heroku.com/ 
+* ทำการ Login
+
+[![Annotation-2019-04-30-231110.png](https://i.postimg.cc/m2MX1491/Annotation-2019-04-30-231110.png)](https://postimg.cc/N5s7ZWpQ)
+* เลือก Create new app และตั้งชื่อโปรเจคของเรา
+[![Annotation-2019-04-30-231540.png](https://i.postimg.cc/g2KPR8hh/Annotation-2019-04-30-231540.png)](https://postimg.cc/DSmD3WBf)
+
+* ติดตั้ง Heroku CLI โดยใช้คำสั่ง
+ 
+เมื่อเราได้ Cloud Server มาแล้วแต่การ Deploy ไฟลล์ขึ้ไปจะต้องใช้คำสั่ง git เพื่อช่วยในในการ Deploy ค่าไปที่ Server ของ Heroku โดยเราจะต้องติดตั่ง git ลงไปในเครื่องของเราเพื่อที่จะสามารถใช้คำสั่งต่างของ git ได้ 
+* ไปที่ https://git-scm.com/ เพื่อทำการติดตั้ง 
