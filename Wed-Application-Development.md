@@ -32,6 +32,8 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'></a><br />
 
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/d1RrrGdz/1556647938019.jpg' border='0' alt='1556647938019'/></a><br /><a href='https://gasstation-nearme.com/mobil'>nearest exxon or mobil station</a><br />
+
 * #### กราฟ
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/SxyxPvDB/1556634804816.jpg' border='0' alt='1556634804816'/></a>
@@ -50,3 +52,5 @@
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/B6xW4qvM/1556634842518.jpg' border='0' alt='1556634842518'/></a>
 
 ###### -นำค่าต่างๆที่อ่านได้จากSensor 6 ชั่วโมงล่าสุดมาเปรียบเทียบกัน
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/8zW57NLY/1556648061857.jpg' border='0' alt='1556648061857'/></a>
