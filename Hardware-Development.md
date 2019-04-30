@@ -2,8 +2,8 @@
 
 **จากการศึกษาข้อมูลเกี่ยวกับ ESP32 แล้ว พบว่าสามารถทำงานได้หลายอย่างและมีประสิทธิภาพ และสิ่งที่ Smartfarm with IOT ได้นำมาใช้ มีดังนี้**
 
-1.Wifi Management
-เราเห็นความสำคัญถึงความสะดวกในการเชื่อมต่อ Internet จึงได้ทำ Wifi Management ขึ้นมา
+1.Wifi Manager
+เราเห็นความสำคัญถึงความสะดวกในการเชื่อมต่อ Internet จึงได้ทำ Wifi Manager ขึ้นมา
 
 [![IMG-20190430-014837.jpg](https://i.postimg.cc/J0FMpMKy/IMG-20190430-014837.jpg)](https://postimg.cc/Fk0MRtMm)
 
