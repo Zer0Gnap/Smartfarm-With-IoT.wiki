@@ -2,7 +2,7 @@
 
 **จากการศึกษาข้อมูลเกี่ยวกับ ESP32 แล้ว พบว่าสามารถทำงานได้หลายอย่างและมีประสิทธิภาพ และสิ่งที่ Smartfarm with IOT ได้นำมาใช้ มีดังนี้**
 
-1.Wifi Manager
+### 1.Wifi Manager
 เราเห็นความสำคัญถึงความสะดวกในการเชื่อมต่อ Internet จึงได้ทำ Wifi Manager ขึ้นมา
 
 [![IMG-20190430-014837.jpg](https://i.postimg.cc/J0FMpMKy/IMG-20190430-014837.jpg)](https://postimg.cc/Fk0MRtMm)
@@ -35,52 +35,7 @@
 
 ***
 
-2.อ่านค่าเซนเซอร์ BME280
-* ในการอ่านค่าเซนเซอร์ เราจำเป็นต้อง include library ดังนี้
-
-[![1556552324572.jpg](https://i.postimg.cc/c1Y0dvMr/1556552324572.jpg)](https://postimg.cc/yWVwPYGH)
-
-* กำหนดขา Pin ที่จะใช้
-
-[![1556552448403.jpg](https://i.postimg.cc/Wb38MkW4/1556552448403.jpg)](https://postimg.cc/MXC1wv8k)
-
-* สามารถเรียกค่าจากเซนเซอร์ได้ดังนี้
-
-[![1556552609294.jpg](https://i.postimg.cc/SKDj7Jty/1556552609294.jpg)](https://postimg.cc/xkN09T27)
-
-***
-
-3.อ่านค่าเซนเซอร์จาก Dallas Temperature
-* ในการอ่านค่าเซนเซอร์ Dallas จำเป็นต้อง include library ดังนี้
-
-[![1556552976351.jpg](https://i.postimg.cc/tTsS9nKJ/1556552976351.jpg)](https://postimg.cc/hzqbrvPR)
-
-* กำหนดขา Pin ที่จะใช้
-
-[![1556553208459.jpg](https://i.postimg.cc/DwfRt0wJ/1556553208459.jpg)](https://postimg.cc/7fcBzx7w)
-
-* สามารถรับค่าจากเซนเซอร์ได้ดังนี้
-
-[![1556553507432.jpg](https://i.postimg.cc/Hk4stVPr/1556553507432.jpg)](https://postimg.cc/FYz4rsvv)
-
-***
-
-4.อ่านค่าเซนเซอร์จาก Ultrasonic
-* ในการอ่านค่าเซนเซอร์ Ultrasonic จำเป็นต้อง include library ดังนี้
-
-[![1556566275079.jpg](https://i.postimg.cc/C5CkTrBs/1556566275079.jpg)](https://postimg.cc/fSLJYKvV)
-
-*สร้างตัวแปรและกำหนดพารามิเตอร์
-
-[![1556566405752.jpg](https://i.postimg.cc/9Mhf5mGs/1556566405752.jpg)](https://postimg.cc/wtwzDd4k)
-
-* สามารถรับค่าจากเซนเซอร์ได้ดังนี้
-
-[![1556566308430.jpg](https://i.postimg.cc/MpHMdpDD/1556566308430.jpg)](https://postimg.cc/9D3QfVsR)
-
-***
-
-5.การส่งค่าขึ้น Databases
+### 2.การส่งค่าขึ้น Databases
 * ทำการ connect host ก่อน
 
 [![1556568935173.jpg](https://i.postimg.cc/Qxfz7fCz/1556568935173.jpg)](https://postimg.cc/nCQTbYvK)
@@ -98,7 +53,7 @@
 
 ***
 
-6.หน้าจอ OLED
+### 3.หน้าจอ OLED
 * การแสดงผลหน้าจอ OLED เป็นส่วนหนึ่งในการแจ้งสถานะ Wifi, สถานะ NETPIT, วัน-เวลา และค่าเซนเซอร์ต่างๆ เขียนโค้ดได้ดังนี้
 
 [![1556565088074.jpg](https://i.postimg.cc/YS08H7x2/1556565088074.jpg)](https://postimg.cc/WDR0GQKx)
@@ -110,3 +65,9 @@
 _หมายเหตุ : เนื่องจากยังไม่ได้ต่อเซนเซอร์ ทำให้ค่าต่างๆไม่เป็นความจริง_
 
 ***
+
+### 4.NETPIE
+* NETPIE เป็น cloud platform ที่พัฒนาขึ้นเพื่ออำนวยความสะดวกให้เกิดการสื่อสารระหว่างอุปกรณ์
+โดยเราต้องกำหนด APPID , KEY , SECRET KEY , ALIAS ของ NETPIE ก่อน
+
+[![1556640996855.jpg](https://i.postimg.cc/7hjdYDWj/1556640996855.jpg)](https://postimg.cc/H84B6GHt)
