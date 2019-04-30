@@ -12,6 +12,8 @@
 
 `const express = require('express') //เรียกใช้ express`
 
+[![Annotation-2019-04-30-123523.png](https://i.postimg.cc/kgHXj27G/Annotation-2019-04-30-123523.png)](https://postimg.cc/JsbL04DC)
+
 ### Requests
 ใช้ในเรียกการสื่อสารพื้นฐานใน HTTP Protocol เช่น การ GET POST และนอกจากนี้ยังรองรับ HTTPS Protocol เราสามารถติดตั้งได้โดยใช้คำสั่ง    
 `npm install requests` ในการติดตั้ง
@@ -19,3 +21,5 @@
 วิธีการ import library
 
 `const express = require('requests') //เรียกใช้ requests`
+
+[![Annotation-2019-04-30-123257.png](https://i.postimg.cc/Rhtc0kGQ/Annotation-2019-04-30-123257.png)](https://postimg.cc/4HJKLFDm)
