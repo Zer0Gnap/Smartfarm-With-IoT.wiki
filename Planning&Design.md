@@ -36,6 +36,6 @@
 2. Atom >> Javascript
 3. FileZilla >> นำไฟล์ใส่ Server
 4. Dreamweaver >> PHP
-5. Git >> ส่ง program ไปยัง Hiroku
+5. Git >> ส่ง program ไปยัง Heroku
 6. SoftwareMySQL >> Database
 
