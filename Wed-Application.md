@@ -6,9 +6,9 @@
 <a href='https://postimg.cc/bGfm6wTw' target='_blank'><img src='https://i.postimg.cc/YShTC4LY/1556251789089.jpg' border='0' alt='1556251789089'/></a>
 
 
-## dashbord
+## dashboard
 
-เมื่อloginเข้าสู่ระบบจะเข้ามายังหน้าdashbord ซึ่งเป็นหน้าหลักที่มีไว้เพื่อแสดงค่าต่างๆ ได้แก่ อุณหภูมิอากาศ-น้ำ-ปุ๋ย ความชื้นในดิน ความดัน และ ค่าแสงสว่าง
+เมื่อloginเข้าสู่ระบบจะเข้ามายังหน้าdashboard ซึ่งเป็นหน้าหลักที่มีไว้เพื่อแสดงค่าต่างๆ ได้แก่ อุณหภูมิอากาศ-น้ำ-ปุ๋ย ความชื้นในดิน ความดัน และ ค่าแสงสว่าง
 
 
 <a href='https://postimg.cc/8scmmvSb' target='_blank'><img src='https://i.postimg.cc/CMHrYCr9/1556251849374.jpg' border='0' alt='1556251849374'/></a>
