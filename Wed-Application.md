@@ -54,3 +54,7 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 
 ### 3.canvas
 `<canvas>`
+
+### 4.Javascript chart.js
+
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/sDJcWCyT/1556642044050.jpg' border='0' alt='1556642044050'/></a>
