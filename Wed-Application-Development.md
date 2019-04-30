@@ -2,7 +2,7 @@
 #####  จากwed: https://elements.envato.com/web-templates/tagged-php
 ###### โดยใช้ Protocol : FTP (File Transfer Protocol) ใช้ในการรับส่งไฟล์ระหว่าง Client และ Server โดยจะมีพอร์ตที่ใช้งานอยู่ 2 พอร์ต คือ พอร์ต 20 ใช้ในการรับส่งไฟล์ ส่วนอีกพอร์ตคือ พอร์ต 21 ใช้ในการควบคุมหรือส่งคำสั่ง FTP
 #### โดยมีขั้นตอนดังนี้
-### 1.Config Database เพื่อเชื่อมต่อกับฐานข้อมูลที่สร้างไว้ที่phpmyadmin
+### 1.Config Database
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/zDpH1SNP/1556607430613.jpg' border='0' alt='1556607430613'/></a>
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/VNs05mM1/1556611350752.jpg' border='0' alt='1556611350752'/></a>
