@@ -73,5 +73,18 @@ _หมายเหตุ : เนื่องจากยังไม่ได�
 [![1556640996855.jpg](https://i.postimg.cc/7hjdYDWj/1556640996855.jpg)](https://postimg.cc/H84B6GHt)
 
 
-ทำการ init และ connect
+ทำการสร้าง microgear และเชื่อมต่อ
+
 [![1556641227728.jpg](https://i.postimg.cc/rm7zcRqT/1556641227728.jpg)](https://postimg.cc/qhXpxRtD)
+
+ใน loop() ควรใส่ microgear.loop() เพื่อคงการเชื่อมต่อ และถ้าหลุดการเชื่อมต่อ ให้เชื่อมต่อใหม่อัตโนมัติ
+
+[![1556641397032.jpg](https://i.postimg.cc/2yj9kyGH/1556641397032.jpg)](https://postimg.cc/7GcnXxp7)
+
+ในการส่งค่า publish ควร deley() ขั้น เพื่อให้เวลาในการส่ง
+
+[![1556641774067.jpg](https://i.postimg.cc/jdSq9hHf/1556641774067.jpg)](https://postimg.cc/gr1PL8Bc)
+
+ทำการ subscribe topic ที่เราสนใจ เพื่อให้ทำการ Event เมื่อมี message
+
+[![1556642005401.jpg](https://i.postimg.cc/zGmzB1mC/1556642005401.jpg)](https://postimg.cc/crmy92LC)  
