@@ -46,3 +46,6 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 ###### การทำงาน microgear จะเป็น Event แล้วจึงไปเรียก function ที่กำหนดไว้
 * `event` -ชื่อ Event
 * `callback` -เรียก function
+
+#### ```PDO [PHP Data Objects]``` 
+เป็น extension ที่สร้างขึ้นเพื่อใช้ในการติดต่อ Database ซึ่งสามารถจัดการ MySQL,SQLite หรือ PostgreSQL ได้ด้วยโค้ดแบบเดียวกัน [uniform method of access] 
