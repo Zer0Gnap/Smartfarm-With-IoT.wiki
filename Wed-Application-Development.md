@@ -22,6 +22,8 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/qRvSK8B6/1556634739038.jpg' border='0' alt='1556634739038'/></a>
 
+###### แสดงค่าที่Sensorอ่านได้ แล้วส่งไปเก็บที่NETPI โดยใช้ microgear เพื่อดึงค่าจากNETPI
+
 * #### สภาพอากาศ
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'></a><br />
