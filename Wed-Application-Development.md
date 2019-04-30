@@ -32,7 +32,7 @@
 
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'></a><br />
 
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/d1RrrGdz/1556647938019.jpg' border='0' alt='1556647938019'/></a><br /><a href='https://gasstation-nearme.com/mobil'>nearest exxon or mobil station</a><br />
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/d1RrrGdz/1556647938019.jpg' border='0' alt='1556647938019'/></a><br /><a href='https://gasstation-nearme.com/mobil'></a><br />
 
 * #### กราฟ
 
