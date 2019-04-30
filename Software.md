@@ -45,14 +45,17 @@
 [![Annotation-2019-04-30-224739.png](https://i.postimg.cc/KYB1gHzc/Annotation-2019-04-30-224739.png)](https://postimg.cc/t1RqKDW8)
 
 หลังจากที่เราเตรียมไฟลล์ในการทำ RESTful API เรียบร้อยแล้วต่อไปเราจะไปเตรียม Cloud Server เพื่อใช้ในการ Deploy ไฟลล์ที่ใช้ในการทำ Line bot โดยในที่นี้เราจะเลือกใช้ Heroku
-* สมัครสมาชิกโดยไปที่ https://www.heroku.com/ 
-* ทำการ Login
+* สามารถสมัครสมาชิก และศึกษาวิธีใช้งานโดยไปที่ https://www.heroku.com/ 
 
-[![Annotation-2019-04-30-231110.png](https://i.postimg.cc/m2MX1491/Annotation-2019-04-30-231110.png)](https://postimg.cc/N5s7ZWpQ)
-* เลือก Create new app และตั้งชื่อโปรเจคของเรา
-[![Annotation-2019-04-30-231540.png](https://i.postimg.cc/g2KPR8hh/Annotation-2019-04-30-231540.png)](https://postimg.cc/DSmD3WBf)
-
-* ติดตั้ง Heroku CLI โดยใช้คำสั่ง
- 
 เมื่อเราได้ Cloud Server มาแล้วแต่การ Deploy ไฟลล์ขึ้ไปจะต้องใช้คำสั่ง git เพื่อช่วยในในการ Deploy ค่าไปที่ Server ของ Heroku โดยเราจะต้องติดตั่ง git ลงไปในเครื่องของเราเพื่อที่จะสามารถใช้คำสั่งต่างของ git ได้ 
-* ไปที่ https://git-scm.com/ เพื่อทำการติดตั้ง 
+* ไปที่ https://git-scm.com/ เพื่อทำการติดตั้ง และศึกษษวิธีใช้งาน
+
+ต่อไปจะเป็นการลงทะเบียน channel กับ Line เพื่อสร้าง Line chat bot โดย
+* ไปที่ https://developers.line.me 
+[![Annotation-2019-05-01-011041.png](https://i.postimg.cc/XNyTSqWt/Annotation-2019-05-01-011041.png)](https://postimg.cc/kDqjWnBy)
+
+หลังจากที่สร้าง  channel เรียบร้อยแล้ว ให้เราสร้างไฟลล์ index.js ขึ้นมาเพื่อยืนยัน Webhook URL กับทาง Line โดยจะต้องใช้เว็บที่ใช้จะต้องเป็น HTTPS เท่านั้นดังนั้นจึงต้อง Deploy ไฟลล์ขั้นไปที่ Heroku โดย code ที่จะใช้ยืนยันจะเป็นการส่งสถาณะ 200 กลับมาเพื่อยืนยันสถาณะว่าสามรถทำงานได้
+[![Annotation-2019-05-01-012319.png](https://i.postimg.cc/LsKcNZnH/Annotation-2019-05-01-012319.png)](https://postimg.cc/K1fpYjPV)
+
+[![Annotation-2019-05-01-012429.png](https://i.postimg.cc/j2mg2Gfs/Annotation-2019-05-01-012429.png)](https://postimg.cc/p5QY1ck7)
+
