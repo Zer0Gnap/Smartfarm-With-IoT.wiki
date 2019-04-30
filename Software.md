@@ -23,3 +23,6 @@
 `const express = require('requests') //เรียกใช้ requests`
 
 [![Annotation-2019-04-30-123257.png](https://i.postimg.cc/Rhtc0kGQ/Annotation-2019-04-30-123257.png)](https://postimg.cc/4HJKLFDm)
+
+### Body-parser
+ใช้ในการ
