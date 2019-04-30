@@ -1,5 +1,6 @@
 #####  Wed Application ใช้ภาษาPHP HTML CSS และJavascript ในการสร้าง และได้ทำการดึง Wed Template มาใช้ 
 #####  จากwed: https://elements.envato.com/web-templates/tagged-php
+#####  Bootstrapdash: https://icons8.com/icons/pack/clothing
 ###### โดยใช้ Protocol : FTP (File Transfer Protocol) ใช้ในการรับส่งไฟล์ระหว่าง Client และ Server โดยจะมีพอร์ตที่ใช้งานอยู่ 2 พอร์ต คือ พอร์ต 20 ใช้ในการรับส่งไฟล์ ส่วนอีกพอร์ตคือ พอร์ต 21 ใช้ในการควบคุมหรือส่งคำสั่ง FTP
 #### โดยมีขั้นตอนดังนี้
 ### 1.Config Database
@@ -23,7 +24,7 @@
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/qRvSK8B6/1556634739038.jpg' border='0' alt='1556634739038'/></a>
 
 ###### -แสดงค่าที่ Sensor อ่านได้ แล้วส่งไปเก็บไว้ที่ NETPI โดยใช้ libarry microgear เพื่อดึงค่าจาก NETPI มาแสดง
-###### -รูปภาพที่แสดงดึงมาใช้จาก icon8
+###### -รูปภาพที่แสดงดึงมาใช้จาก icon8 https://icons8.com/icons/pack/clothing
  
 * #### สภาพอากาศ
 
