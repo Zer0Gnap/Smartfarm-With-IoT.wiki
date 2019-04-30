@@ -51,3 +51,5 @@ microgear เป็น client library ของ NETPIE ที่เปลี่�
 เป็น extension ที่สร้างขึ้นเพื่อใช้ในการติดต่อ Database ซึ่งสามารถจัดการ MySQL,SQLite หรือ PostgreSQL ได้ด้วยโค้ดแบบเดียวกัน [uniform method of access] 
 #### ```try {$dh = new PDO("mysql:host=$host;dbname=$dbname", $user, $pass); } ``` 
 #### ```catch(PDOException $e) {echo $e->getMessage();}``` 
+
+### 3.<canvas>
