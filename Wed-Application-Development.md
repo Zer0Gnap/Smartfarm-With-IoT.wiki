@@ -24,7 +24,7 @@
 
 * สภาพอากาศ
 
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'>nearest woodforest bank</a><br />
+<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/V6NsNr3D/1556634779696.jpg' border='0' alt='1556634779696'/></a><br /><a href='https://banks-nearme.com/woodforest-bank-near-me'></a><br />
 
 * กราฟ
 
