@@ -1,4 +1,5 @@
-#####  Wed Application ใช้ภาษาPHP HTML CSS และJavascript ในการสร้าง และได้ทำการดึง Wed Template มาใช้ จากwed:
+#####  Wed Application ใช้ภาษาPHP HTML CSS และJavascript ในการสร้าง และได้ทำการดึง Wed Template มาใช้ 
+#####  จากwed: https://elements.envato.com/web-templates/tagged-php
 #### โดยมีขั้นตอนดังนี้
 1.Config Database เพื่อเชื่อมต่อกับฐานข้อมูลที่สร้างไว้ที่phpmyadmin
 
