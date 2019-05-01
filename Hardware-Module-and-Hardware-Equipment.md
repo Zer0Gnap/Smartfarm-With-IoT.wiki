@@ -84,3 +84,21 @@ Protocol : SPI
 * SCK -> SCK
 
 [![BME280.png](https://i.postimg.cc/wTjFchDY/BME280.png)](https://postimg.cc/hhN9KQC2)
+
+
+***
+
+7.Diaphragm Pump
+
+เป็นปั้มน้ำที่ใช้หลักการลูหสูบในการสร้างแรงอัด
+
+[![20161110-135246-optimized.jpg](https://i.postimg.cc/sDfd1cSp/20161110-135246-optimized.jpg)](https://postimg.cc/rzHYP5fm)
+
+
+***
+
+8. Power Supply 12VDC 30A
+
+ใช้เป็นแหล่งจ่ายให้ไดอะแฟรมปั๊มทำงาน เนื่องจากMCU ไม่สามารถขับปั๊มได้
+
+[![ps1-100w-sf12-0.png](https://i.postimg.cc/JndJJK0G/ps1-100w-sf12-0.png)](https://postimg.cc/ZBpCz8rS)
